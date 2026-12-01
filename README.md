@@ -9,7 +9,7 @@ Você pode me contatar no Discord (@73ibuprofeno) caso queira falar comigo e sab
 
 Flw!
 
-![Eu amo: Linux](https://img.shields.io/badge/Eu%20amo-Linux-898BF5)
-![Linguagem: Lua](https://img.shields.io/badge/Linguagem-Lua-2326A8)
-![Distro: Debian](https://img.shields.io/badge/Distro-Debian-BD0B41)
-![Editor: VSCodium](https://img.shields.io/badge/Editor-VSCodium-0B88BD)
+![Eu amo: Linux](https://img.shields.io/badge/Linux-898BF5)
+![Linguagem: Lua](https://img.shields.io/badge/Lua-2326A8)
+![Distro: Debian](https://img.shields.io/badge/Debian-BD0B41)
+![Editor: VSCodium](https://img.shields.io/badge/VSCodium-0B88BD)
