@@ -1,5 +1,5 @@
 # [ 73ibuprofeno ]
-Oioi, meu nome é Ryan, tenho 13 anos, estudo a linguagem Lua e uso Debian como OS principal.
+Oioi, meu nome é Ryan, estudo a linguagem Lua e uso Debian como OS principal.
 
 Aqui no meu GitHub você vai encontrar repositórios experimentais, testes, estudos e mais.
 
